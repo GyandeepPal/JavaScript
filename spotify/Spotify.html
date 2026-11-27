@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Spotify</title>
 
     <link rel="stylesheet" href="spotify.css">
@@ -15,37 +16,125 @@
     <nav class="container flex">
 
         <!-- Left -->
-        <div class="home flex">
-            <ul class="flex">
-                <li>
-                    <img src="Spotify Black.png" alt="Spotify">
-                </li>
+        <div class="left flex">
 
-                <li>
-                    <img height="36" width="34px" src="search.svg" alt="Search">
-                </li>
-            </ul>
+            <!-- Spotify Logo -->
+            <img class="logo" src="Spotify Black.png" alt="Spotify">
+
+            <!-- Search Icon -->
+            <img class="search" src="search.svg" alt="Search">
+
         </div>
 
         <!-- Right -->
         <div class="right flex">
 
-            <ul class="flex">
-                <li>
-                    <img src="img.svg" alt="Home">
-                </li>
+            <!-- Home -->
+            <img class="home" src="img.svg" alt="Home">
 
-                <li>
-                    <input type="text" placeholder="What You Do Want to Play?">
-                </li>
-            </ul>
+            <!-- Search Box -->
+            <input type="text" placeholder="What do you want to play?">
 
-            <button>Explore Premium</button>
-            <button>Install App</button>
+            <!-- Buttons -->
+            <div class="button flex">
+                <button>Explore Premium</button>
+                <button>Install App</button>
+                <div class="svg">
 
-        </div>
+                </div>
+
+            </div>
 
     </nav>
+    <div class="sidebar">
+
+        <div class="leftPage">
+
+            <div class="icon1">Your Library</div>
+
+            <button class="Artists">Artists</button>
+
+            <div class="icon2"> <img src="search.svg" alt=""><input type="text" placeholder="Search"> Resent</div>
+            <div class="actor">
+                <div class="Songs"> <img src="https://i.scdn.co/image/ab6761610000e5eb0e03d94a7d567c5d4f73d3ed" alt="">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606">
+                        </path>
+                    </svg> B Praak
+                </div>
+
+                <div class="Songs"><img
+                        src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Sidhu_Moose_Wala_during_the_shooting_of_his_film_Moosa_Jatt_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+                        alt=""><svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606">
+                        </path>
+                    </svg>
+
+                    Sidhhu Moose Wala
+                </div>
+
+
+                <div class="Songs">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgndetGl1K9U844lviJ3DepBElXWiJGQhImxblrZ3jHRLo732qbBBaTl2tEbvETJmun3cqBz3VX5FVZXARZ0W_sxto5SzSGo36FleF7g&s"
+                        alt="Jasleen Royal">
+
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606">
+                        </path>
+                    </svg>
+
+                    <span>Jasleen Royal</span>
+                </div>
+
+
+                <div class="Songs">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9qJcjFVYfV4p0z5-CmR3WDTevOooJTo_MOlbHP1pYChAJDL2Y-hjT2nxjrpX7ggxpCd3ZAVkCvAJOog1FisiIZ80nUXU0cUFsM_6QE--6&s=10"
+                        alt="">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606">
+                        </path>
+                    </svg>
+                    Garry Shandhu
+                </div>
+
+
+                <div class="Songs">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdUKONjri-LPAYITLg6aos1EhSxic3crbyHX3eWZiwdQ&s=10"
+                        alt="">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606">
+                        </path>
+                    </svg>
+                    Manni Shandhu
+                </div>
+
+
+                <div class="Songs">
+
+                    <img src="data:image/webp;base64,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"
+                        alt="">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606">
+                        </path>
+                    </svg>
+
+                    Diljit Dosanjh
+                </div>
+
+            </div>
+        </div>
+
+        <div class="middel"></div>
+        <div class="rightPage"></div>
+    </div>
 
 </body>
 

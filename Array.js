@@ -23,5 +23,7 @@ let a =[1,2,34,5,5]
 let b =[4,3,25,6,6]
 let c =[6,5,43,57,4]
 
-console.log(a.concat(b,c).toString());
+// console.log(a.concat(b,c).toString());
+console.log(c);
+
 

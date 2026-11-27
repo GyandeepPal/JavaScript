@@ -3,70 +3,208 @@ body {
     color: white;
 }
 
-/* Main container */
+/* Navbar */
 .container {
     width: 100%;
-    display: flex;
+    min-height: 70px;
     align-items: center;
+    padding: 10px 20px;
 }
 
-/* Left section */
+/* Left */
 .left {
-    width: 20vw;
-}
-
-/* Right section */
-.right {
-    width: 80vw;
-    display: flex;
+    width: 20%;
     align-items: center;
-    justify-content: flex-end;
+    gap: 20px;
 }
 
-/* Home / Spotify logo */
-.home img {
-    width: 102px;
-    height: 70px;
+/* Spotify Logo */
+.logo {
+    width: 12vw;
+    height: 12vh;
     object-fit: contain;
 }
 
-.home ul {
-    list-style: none;
-    display: flex;
+/* Search Icon */
+.search {
+    width: 32px;
+    height: 32px;
+}
+
+/* Right */
+.right {
+    width: 80%;
     align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
 }
 
-/* Right side list */
-.right ul {
-    list-style: none;
-    display: flex;
-    align-items: center;
+/* Home Icon */
+.home {
+    width: 32px;
+    height: 32px;
 }
 
-/* Right side images */
-.right ul img {
-    width: 25px;
-    height: 25px;
-}
-
-/* Search input */
+/* Search Input */
 input {
     width: 30vw;
-    height: 7vh;
-    padding: 13px 18px;
-    border-radius: 22px;
-    border: white;
+    height: 45px;
+
+    padding: 0 18px;
+
+    border-radius: 25px;
+    border: 1px solid #555;
+
     outline: none;
-    background-color:rgba(33, 33, 33, 0.44);
+
+    background-color: #212121;
+    color: white;
+
+    font-size: 15px;
+}
+
+input::placeholder {
+    color: #b3b3b3;
 }
 
 /* Buttons */
-.right button {
+.button {
+    gap: 10px;
+}
+
+.button button {
     height: 40px;
-    width: 122px;
-    margin-left: 12px;
-    border-radius: 22px;
+    padding: 0 18px;
+
     border: none;
+    border-radius: 22px;
+
+    background-color: white;
+    color: black;
+
     font-weight: bold;
     cursor: pointer;
+
+    white-space: nowrap;
+}
+
+.button button:hover {
+    transform: scale(1.03);
+}
+
+.sidebar {
+    display: flex;
+    justify-content: flex-start;
+    border-radius: 12px;
+    gap: 15px;
+
+}
+
+.leftPage {
+    height: 80vh;
+    width: 25vw;
+    background-color: rgb(66, 65, 65, 0.23);
+    padding: 11px;
+
+    align-items: center;
+    gap: 15px;
+
+}
+
+.rightPage {
+    height: 80vh;
+    width: 20vw;
+    background-color: rgba(66, 65, 65, 0.23);
+    border-radius: 12px;
+
+}
+
+.middel {
+    height: 80vh;
+    width: 55vw;
+    background-color: rgba(66, 65, 65, 0.23);
+    border-radius: 12px;
+}
+
+.icon1 {
+    white-space: nowrap;
+   padding: 17px 12px;
+    
+}
+
+.Artists{
+   padding: 9px 40px;
+   border: none;
+   border-radius: 16px;
+
+   background-color: #212121;
+   color: white;
+
+}
+
+.icon2 img {
+    width: 20px;
+    height: 20px;
+
+}
+
+.icon2 {
+    width: 20px;
+    height: 13px;
+
+    display: flex;
+    justify-content:flex-start;
+    align-items: center;
+
+    gap: 10px;
+    margin: 22px 22px;
+
+}
+
+.Resent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.Songs {
+    height: 60px;
+    transition: 0.3s;
+}
+.Songs:hover{
+    background-color: #555;
+    border-radius: 12px;
+
+}
+.Songs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.Songs svg {
+    width: 20px;
+    height: 20px;
+    fill: white;
+}
+
+.Songs:hover {
+    background-color: #2a2a2a;
+}
+
+.Songs img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+    flex-shrink: 0;
 }
