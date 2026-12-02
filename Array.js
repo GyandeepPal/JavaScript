@@ -19,11 +19,36 @@
 
 
 // concat
-let a =[1,2,34,5,5]
-let b =[4,3,25,6,6]
-let c =[6,5,43,57,4]
+// let a =[1,2,34,5,5]
+// let b =[4,3,25,6,6] first
+// let c =[6,5,43,57,4]
 
 // console.log(a.concat(b,c).toString());
-console.log(c);
+// let today = new Date();
+
+// console.log("Day "+today.getDay());     // Day of week (0–6)
+// console.log("Taday "+today.getDate());   // Day of month (1–31)
+// console.log("Month "+today.getMonth());  // Month (0–11)
+// console.log("Year "+today.getFullYear());// Full year
 
 
+// let sum = 0;
+// for (index = 0; index <= 100; index++) {
+//     if (index % 2 == 0) {
+//         sum += index
+//     }
+// }
+// console.log(sum);
+
+// let i = Number(prompt("Enter First No. "));
+// let j = Number(prompt("Enter second No. "));
+
+// for (let j = 1; j <= 10; j++) {
+//     console.log(`${i * j}`);
+// }
+
+for (let index = 50; index >1; index--) {
+    
+    console.log(index);
+    
+}
