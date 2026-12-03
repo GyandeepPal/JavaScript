@@ -52,7 +52,34 @@
 
 // console.log(friends[3]);
 
-let a=21;
-let b=33;
-let result =(a>b)? console.log("True"):console.log("fals");
+// let a=21;
+// let b=33;
+// let result =(a>b)? console.log("True"):console.log("fals");
 
+// let a; 
+// console.log(a);
+// a=5;
+// console.log(a);
+
+
+// console.log("Hello");
+
+// let Gyan = setTimeout(() => {
+//     console.log("Gyan kiase ho");
+
+// }, 2000);
+
+// let count = 0;
+// let joy = setInterval(() => {
+//     console.log("Hello gyan");
+//     count++
+//     if (count === 4) {
+//         clearInterval(joy);
+//     }
+// }, 3000,);
+
+
+let joy =setInterval(() => {
+    console.log("Hello gyan");
+    
+}, [3000],4);
