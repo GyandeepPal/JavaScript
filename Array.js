@@ -64,21 +64,39 @@
 
 
 
-for (let i = 2; i <= 100; i++) {
+// for (let i = 2; i <= 100; i++) {
 
-    let isPrime = true;
+//     let isPrime = true;
 
-    for (let j = 2; j < i; j++) {
+//     for (let j = 2; j < i; j++) {
 
-        if (i % j == 0) {
-            isPrime = false;
-            break;
-        }
-    }
+//         if (i % j == 0) {
+//             isPrime = false;
+//             break;
+//         }
+//     }
 
-    if (isPrime) {
-        console.log(i, "Prime hai");
-    } else {
-        console.log(i, "Prime nahi hai");
-    }
-}
+//     if (isPrime) {
+//         console.log(i, "Prime hai");
+//     } else {
+//         console.log(i, "Prime nahi hai");
+//     }
+// }
+
+
+// let useInpute = prompt("enter your Name");
+// let Name =useInpute
+
+// console.log("My name is ", Name);
+// console.log("My name is ", useInpute);
+
+// console.log(`name is ${useInpute}`);
+// console.log(`name is ${Name}`);
+// console.log("toatal Corrector: ",Name.length);
+
+console.log("My Name Is \' Gyan deep pal");
+console.log("My Name Is \" Gyan deep pal");
+console.log("My Name Is \\ Gyan deep pal");
+console.log("My Name Is / Gyan deep pal");
+
+
