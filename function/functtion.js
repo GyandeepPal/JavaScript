@@ -93,9 +93,20 @@
 
 
 /** This is for the lengthe of the String  */
-const str1 = function name() {
-    let srt = "Gyan Deep pal"
-    console.log("The String is: " + srt + " " + "\n" 
-        + "The lenght of the String:" +" "+ srt.length);
+// const str1 = function name() {
+//     let srt = "Gyan Deep pal"
+//     console.log("The String is: " + srt + " " + "\n" 
+//         + "The lenght of the String:" +" "+ srt.length);
+// }
+// return str1()
+
+
+/** Even rendom number */
+
+const nums = function name(params) {
+    let num = Math.floor(Math.random() * 10) * 12;
+    if (num % 2 == 0) {
+        console.log(num);
+    }
 }
-return str1()
+nums()
