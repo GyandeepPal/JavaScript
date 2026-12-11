@@ -103,10 +103,97 @@
 
 /** Even rendom number */
 
-const nums = function name(params) {
-    let num = Math.floor(Math.random() * 10) * 12;
-    if (num % 2 == 0) {
-        console.log(num);
-    }
+// const nums = function name(params) {
+//     let num = Math.floor(Math.random() * 10) * 12;
+//     if (num % 2 == 0) {
+//         console.log(num);
+//     }
+// }
+// nums()
+
+
+/**
+ * fat Arrow function
+ * 
+ * let HH=()=>{
+ * code;
+ * 
+ * }
+ * 
+ * Anonymus function
+ * 
+ * let a = function(){
+ * code;
+ * }
+ * 
+ * IIFE function
+ * 
+ * (function () {
+ * 
+  console.log(message);
+
+  })();
+ * 
+
+
+// HOF (Higher Order Function)
+  function fun(){
+  console.log("hello word ")
+  }
+  function fun1(Action){
+  Action();
+  Action();
+  }
+  fun1(fun);
+
+ */
+
+//   let a=2;
+
+//   let first = function fun(){
+//     console.log("the value" ,a);
+    
+//   }
+// first()
+
+//     let second = function fun(){
+//     console.log("the value" ,a);
+    
+//   }
+//   second()
+
+  // jb var ko kisi function ke under block bana kr uske under variable decleare karo ge to function Scop ban  jaega
+
+
+  // let arr=[11,22,3,6,4,5,6,];
+
+  // arr.forEach((value , index)=>{ //for Each loop
+  //   console.log(`${index} ${value}`);
+    
+  // })
+
+
+//   for(let num of arr){    // for.... of loop
+//     console.log(num);
+    
+//   }
+// console.log("\n");
+
+
+//   for(let num in arr){    // for.... in loop
+//     console.log(num);
+    
+//   }
+
+
+
+// boject
+
+const Name = {
+  Brand:"BMW",
+  model:"2026",
+  color:"red",
+  price:"1000000"
 }
-nums()
+console.log(Name);
+console.log(Name.color);
